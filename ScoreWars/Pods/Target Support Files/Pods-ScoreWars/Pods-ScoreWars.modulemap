@@ -1,0 +1,6 @@
+framework module Pods_ScoreWars {
+  umbrella header "Pods-ScoreWars-umbrella.h"
+
+  export *
+  module * { export * }
+}
