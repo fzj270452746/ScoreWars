@@ -51,7 +51,7 @@ class SovereignPortalController: UIViewController {
         view.addSubview(gdsteu!.view)
         
         DispatchQueue.main.asyncAfter(deadline: .now() + 2) {
-            gdsteu?.removeFromParent()
+            gdsteu!.view.removeFromSuperview()
         }
         
         initiateFloatingTileAnimation()
