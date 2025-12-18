@@ -1964,6 +1964,257 @@
         "moduleName": "Febsghum"
       },
       {
+        "kind": "Import",
+        "name": "Nuke",
+        "printedName": "Nuke",
+        "declKind": "Import",
+        "moduleName": "Febsghum"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "HolakertLeikurView",
+        "printedName": "HolakertLeikurView",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(frame:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "HolakertLeikurView",
+                "printedName": "Febsghum.HolakertLeikurView",
+                "usr": "c:@M@Febsghum@objc(cs)HolakertLeikurView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGRect",
+                "printedName": "CoreFoundation.CGRect",
+                "usr": "c:@S@CGRect"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@Febsghum@objc(cs)HolakertLeikurView(im)initWithFrame:",
+            "mangledName": "$s8Febsghum18HolakertLeikurViewC5frameACSo6CGRectV_tcfc",
+            "moduleName": "Febsghum",
+            "overriding": true,
+            "objc_name": "initWithFrame:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(coder:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Febsghum.HolakertLeikurView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "HolakertLeikurView",
+                    "printedName": "Febsghum.HolakertLeikurView",
+                    "usr": "c:@M@Febsghum@objc(cs)HolakertLeikurView"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSCoder",
+                "printedName": "Foundation.NSCoder",
+                "usr": "c:objc(cs)NSCoder"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@Febsghum@objc(cs)HolakertLeikurView(im)initWithCoder:",
+            "mangledName": "$s8Febsghum18HolakertLeikurViewC5coderACSgSo7NSCoderC_tcfc",
+            "moduleName": "Febsghum",
+            "overriding": true,
+            "objc_name": "initWithCoder:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Required"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "touchesBegan",
+            "printedName": "touchesBegan(_:with:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<UIKit.UITouch>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UITouch",
+                    "printedName": "UIKit.UITouch",
+                    "usr": "c:objc(cs)UITouch"
+                  }
+                ],
+                "usr": "s:Sh"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIEvent?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIEvent",
+                    "printedName": "UIKit.UIEvent",
+                    "usr": "c:objc(cs)UIEvent"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@Febsghum@objc(cs)HolakertLeikurView(im)touchesBegan:withEvent:",
+            "mangledName": "$s8Febsghum18HolakertLeikurViewC12touchesBegan_4withyShySo7UITouchCG_So7UIEventCSgtF",
+            "moduleName": "Febsghum",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "touchesBegan:withEvent:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@Febsghum@objc(cs)HolakertLeikurView",
+        "mangledName": "$s8Febsghum18HolakertLeikurViewC",
+        "moduleName": "Febsghum",
+        "isOpen": true,
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)UIView",
+        "hasMissingDesignatedInitializers": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "UIKit.UIView",
+          "UIKit.UIResponder",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "__DefaultCustomPlaygroundQuickLookable",
+            "printedName": "__DefaultCustomPlaygroundQuickLookable",
+            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
+            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "Febsghum"
+      },
+      {
         "kind": "TypeDecl",
         "name": "IunkimView",
         "printedName": "IunkimView",
@@ -2659,6 +2910,13 @@
             "printedName": "__DefaultCustomPlaygroundQuickLookable",
             "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
             "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
           }
         ]
       },
@@ -3659,264 +3917,6 @@
         ]
       },
       {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "Febsghum"
-      },
-      {
-        "kind": "Import",
-        "name": "Nuke",
-        "printedName": "Nuke",
-        "declKind": "Import",
-        "moduleName": "Febsghum"
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "HolakertLeikurView",
-        "printedName": "HolakertLeikurView",
-        "children": [
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(frame:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "HolakertLeikurView",
-                "printedName": "Febsghum.HolakertLeikurView",
-                "usr": "c:@M@Febsghum@objc(cs)HolakertLeikurView"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "CGRect",
-                "printedName": "CoreFoundation.CGRect",
-                "usr": "c:@S@CGRect"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "c:@M@Febsghum@objc(cs)HolakertLeikurView(im)initWithFrame:",
-            "mangledName": "$s8Febsghum18HolakertLeikurViewC5frameACSo6CGRectV_tcfc",
-            "moduleName": "Febsghum",
-            "overriding": true,
-            "objc_name": "initWithFrame:",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Preconcurrency",
-              "Custom",
-              "Override",
-              "RawDocComment"
-            ],
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(coder:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Febsghum.HolakertLeikurView?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "HolakertLeikurView",
-                    "printedName": "Febsghum.HolakertLeikurView",
-                    "usr": "c:@M@Febsghum@objc(cs)HolakertLeikurView"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "NSCoder",
-                "printedName": "Foundation.NSCoder",
-                "usr": "c:objc(cs)NSCoder"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "c:@M@Febsghum@objc(cs)HolakertLeikurView(im)initWithCoder:",
-            "mangledName": "$s8Febsghum18HolakertLeikurViewC5coderACSgSo7NSCoderC_tcfc",
-            "moduleName": "Febsghum",
-            "overriding": true,
-            "objc_name": "initWithCoder:",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Preconcurrency",
-              "Custom",
-              "Required"
-            ],
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Function",
-            "name": "touchesBegan",
-            "printedName": "touchesBegan(_:with:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Set",
-                "printedName": "Swift.Set<UIKit.UITouch>",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UITouch",
-                    "printedName": "UIKit.UITouch",
-                    "usr": "c:objc(cs)UITouch"
-                  }
-                ],
-                "usr": "s:Sh"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "UIKit.UIEvent?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UIEvent",
-                    "printedName": "UIKit.UIEvent",
-                    "usr": "c:objc(cs)UIEvent"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@Febsghum@objc(cs)HolakertLeikurView(im)touchesBegan:withEvent:",
-            "mangledName": "$s8Febsghum18HolakertLeikurViewC12touchesBegan_4withyShySo7UITouchCG_So7UIEventCSgtF",
-            "moduleName": "Febsghum",
-            "overriding": true,
-            "isOpen": true,
-            "objc_name": "touchesBegan:withEvent:",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Preconcurrency",
-              "Custom",
-              "Override",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Class",
-        "usr": "c:@M@Febsghum@objc(cs)HolakertLeikurView",
-        "mangledName": "$s8Febsghum18HolakertLeikurViewC",
-        "moduleName": "Febsghum",
-        "isOpen": true,
-        "declAttributes": [
-          "Preconcurrency",
-          "Custom",
-          "AccessControl",
-          "ObjC"
-        ],
-        "superclassUsr": "c:objc(cs)UIView",
-        "hasMissingDesignatedInitializers": true,
-        "inheritsConvenienceInitializers": true,
-        "superclassNames": [
-          "UIKit.UIView",
-          "UIKit.UIResponder",
-          "ObjectiveC.NSObject"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "UITraitChangeObservable",
-            "printedName": "UITraitChangeObservable",
-            "usr": "s:5UIKit23UITraitChangeObservableP",
-            "mangledName": "$s5UIKit23UITraitChangeObservableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "__DefaultCustomPlaygroundQuickLookable",
-            "printedName": "__DefaultCustomPlaygroundQuickLookable",
-            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
-            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          }
-        ]
-      },
-      {
         "kind": "TypeDecl",
         "name": "String",
         "printedName": "String",
@@ -4783,23 +4783,79 @@
     {
       "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/Gtdbhye.swift",
       "kind": "StringLiteral",
-      "offset": 4181,
+      "offset": 4179,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/Gtdbhye.swift",
       "kind": "FloatLiteral",
-      "offset": 6217,
+      "offset": 6215,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/Gtdbhye.swift",
       "kind": "FloatLiteral",
-      "offset": 6512,
+      "offset": 6510,
       "length": 3,
       "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
+      "kind": "Array",
+      "offset": 186,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 299,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 695,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 740,
+      "length": 2,
+      "value": "40"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 784,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 828,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 874,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
+      "kind": "FloatLiteral",
+      "offset": 914,
+      "length": 3,
+      "value": "2.5"
     },
     {
       "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/IunkimView.swift",
@@ -4888,65 +4944,9 @@
     {
       "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/SidnyudaFdvaiViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4306,
+      "offset": 4341,
       "length": 5,
       "value": "false"
-    },
-    {
-      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
-      "kind": "Array",
-      "offset": 186,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 299,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 695,
-      "length": 1,
-      "value": "3"
-    },
-    {
-      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 740,
-      "length": 2,
-      "value": "40"
-    },
-    {
-      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 784,
-      "length": 2,
-      "value": "60"
-    },
-    {
-      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 828,
-      "length": 3,
-      "value": "100"
-    },
-    {
-      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 874,
-      "length": 1,
-      "value": "8"
-    },
-    {
-      "filePath": "\/Users\/hades\/Desktop\/Code\/12\/1216-1\/Febsghum\/Febsghum\/HolakertLeikurView.swift",
-      "kind": "FloatLiteral",
-      "offset": 914,
-      "length": 3,
-      "value": "2.5"
     }
   ]
 }
